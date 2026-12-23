@@ -1,0 +1,6 @@
+{
+  "name": "side-show",
+  "version": "0.1.0",
+  "description": "Remembers tables, checklists and text from this session in a side timeline, with a version per change and the prompt that made it",
+  "types": "./types/index.d.ts"
+}

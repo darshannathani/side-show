@@ -1,0 +1,11 @@
+{
+  "name": "side-show-mods",
+  "owner": { "name": "side-show" },
+  "plugins": [
+    {
+      "name": "side-show",
+      "source": "./",
+      "description": "Remembers tables, checklists and text from this session in a side timeline, with a version per change and the prompt that made it"
+    }
+  ]
+}
